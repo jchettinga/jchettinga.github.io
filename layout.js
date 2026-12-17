@@ -1,0 +1,23 @@
+/** @format */
+
+let headerContent = `
+    <div class = "title">
+      <a href = "./index.html"><h1>Jakobus Hettinga</h1></a>
+    </div>
+    <div class = "navButtons">
+      <a href = "./about.html"><h1>about</h1></a>
+      <a href = "./projects.html"><h1>projects</h1></a>
+      <a href = "./contact.html"><h1>contact</h1></a>
+    </div>`;
+let footerContent = `
+<div>
+      <p>Copyright &copy; 2027.<br>
+      Website designed and created by Jakobus Hettinga</p>
+    </div>
+    <div>
+      <p>Contact:<br>
+      <a href = "https://www.linkedin.com/in/jakobus-hettinga/" target = "_blank">LinkedIn</a> | <a href = "https://github.com/jchettinga" target = "_blank">GitHub</a> | <a href = "./contact.html">Email</a></p>
+    </div>`;
+
+document.getElementById("header").innerHTML = headerContent;
+document.getElementById("footer").innerHTML = footerContent;

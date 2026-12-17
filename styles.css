@@ -1,0 +1,160 @@
+/** @format */
+
+:root {
+  --colourdark: #687351;
+  --colourlight: #9ba17f;
+  --colourbase: #e8e4db;
+  --colourbasedark: #c9c1ae;
+}
+
+body {
+  background-color: var(--colourbase);
+  margin: 0px;
+  padding: 0px;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+}
+div {
+  border: 1px black none;
+}
+
+a {
+  text-decoration: underline;
+  color: inherit;
+}
+
+/*this is for formatting the header nav bar*/
+#header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  background-color: var(--colourlight);
+  max-width: 100%;
+  min-height: 8vh;
+  justify-content: space-between;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-color: var(--colourdark);
+  border-style: solid;
+  border-width: 3.5px;
+  z-index: 1; /*make sure all relative content displays behind the nav bar*/
+}
+
+#header a {
+  text-decoration: none;
+}
+
+#header .title {
+  margin: auto 10px;
+}
+
+#header .navButtons {
+  width: 50vw;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  line-height: 0rem;
+}
+
+#header .navButtons {
+  margin: auto 0px;
+}
+/*end of nav bar formatting*/
+
+/*this is for formatting main container*/
+.mainCont {
+  background-color: var(--colourbasedark);
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  border-color: var(--colourdark);
+  border-style: solid;
+  border-width: 0px 3.5px;
+  min-height: 86vh;
+  font-size: 1.5rem;
+}
+
+.mainCont .half {
+  width: 40vw;
+  padding: 10px;
+}
+.mainCont .full {
+  width: 80vw;
+  padding: 10px;
+}
+
+.mainCont .imgCont {
+  margin: auto 0px;
+  width: 40%;
+  max-width: 500px;
+  padding: 20px;
+}
+
+.mainCont img {
+  max-width: 100%;
+  border-color: var(--colourdark);
+  border-width: 5px;
+  border-style: outset;
+}
+
+@media screen and (max-width: 1200px) {
+  div.mainCont {
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+  .mainCont div {
+    margin: 0px;
+  }
+  .mainCont .imgCont {
+    width: 100%;
+  }
+  .mainCont .half {
+    margin: 0px auto;
+    width: 90%;
+    padding: 10px;
+  }
+  .mainCont .imgCont {
+    width: 90%;
+    margin: auto;
+  }
+}
+
+/*end of main container formatting*/
+
+/* this is for formatting footer container*/
+#footer {
+  display: flex;
+  background-color: var(--colourlight);
+  max-width: 100%;
+  height: auto;
+  min-height: 8vh;
+  justify-content: space-between;
+  border-color: var(--colourdark);
+  border-style: solid;
+  border-width: 3.5px;
+  color: darkolivegreen;
+  padding: 0px 20px;
+}
+
+#footer div {
+  margin: auto 0px;
+}
+/* end of footer styling*/
+
+#error {
+  margin: 20px auto;
+  text-align: center;
+}
+
+#error button {
+  width: 35%;
+  height: 5vh;
+  background-color: var(--colourlight);
+  border-color: var(--colourdark);
+  border-style: solid;
+  border-width: 3.5px;
+}
+
+/*small screen adjustments*/
