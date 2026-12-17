@@ -21,3 +21,13 @@ let footerContent = `
 
 document.getElementById("header").innerHTML = headerContent;
 document.getElementById("footer").innerHTML = footerContent;
+
+document.documentElement.style.setProperty(
+  "--header-height-value",
+  document.querySelector("#header").offsetHeight + "px",
+);
+
+document.documentElement.style.setProperty(
+  "--footer-height-value",
+  document.querySelector("#footer").offsetHeight + "px",
+);
