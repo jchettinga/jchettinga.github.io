@@ -79,11 +79,11 @@ a {
 
 .mainCont .half {
   width: 40vw;
-  padding: 10px;
+  padding: 0px;
 }
 .mainCont .full {
   width: 80vw;
-  padding: 10px;
+  padding: 0px;
 }
 
 .mainCont .imgCont {
@@ -111,7 +111,8 @@ a {
   .mainCont .imgCont {
     width: 100%;
   }
-  .mainCont .half {
+  .mainCont .half,
+  .mainCont .full {
     margin: 0px auto;
     width: 90%;
     padding: 10px;
@@ -120,6 +121,15 @@ a {
     width: 90%;
     margin: auto;
   }
+}
+
+.full button {
+  width: 15%;
+  height: 5vh;
+  background-color: var(--colourlight);
+  border-color: var(--colourdark);
+  border-style: solid;
+  border-width: 3.5px;
 }
 
 /*end of main container formatting*/
@@ -143,19 +153,3 @@ a {
   margin: auto 0px;
 }
 /* end of footer styling*/
-
-#error {
-  margin: 20px auto;
-  text-align: center;
-}
-
-#error button {
-  width: 35%;
-  height: 5vh;
-  background-color: var(--colourlight);
-  border-color: var(--colourdark);
-  border-style: solid;
-  border-width: 3.5px;
-}
-
-/*small screen adjustments*/
