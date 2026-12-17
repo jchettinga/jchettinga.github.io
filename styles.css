@@ -5,6 +5,8 @@
   --colourlight: #9ba17f;
   --colourbase: #e8e4db;
   --colourbasedark: #c9c1ae;
+  --header-height: var(--header-height-value);
+  --footer-height: var(--footer-height-value);
 }
 
 body {
@@ -65,14 +67,13 @@ a {
 /*this is for formatting main container*/
 .mainCont {
   background-color: var(--colourbasedark);
-  padding: 10px;
   display: flex;
   flex-direction: row;
   justify-content: space-evenly;
   border-color: var(--colourdark);
   border-style: solid;
   border-width: 0px 3.5px;
-  min-height: 86vh;
+  min-height: calc(100vh - var(--footer-height) - var(--header-height));
   font-size: 1.5rem;
 }
 
