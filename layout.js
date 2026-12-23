@@ -2,12 +2,12 @@
 
 let headerContent = `
     <div class = "title">
-      <a href = "./index.html"><h1>Jakobus Hettinga</h1></a>
+      <a href = "./index.html" id = "plainLink"><h1>Jakobus Hettinga</h1></a>
     </div>
     <div class = "navButtons">
-      <a href = "./about.html"><h1>about</h1></a>
-      <a href = "./projects.html"><h1>projects</h1></a>
-      <a href = "./contact.html"><h1>contact</h1></a>
+      <a href = "./about.html" id = "plainLink"><h1>about</h1></a>
+      <a href = "./projects.html" id = "plainLink"><h1>projects</h1></a>
+      <a href = "./contact.html" id = "plainLink"><h1>contact</h1></a>
     </div>`;
 let footerContent = `
 <div>
@@ -16,7 +16,7 @@ let footerContent = `
     </div>
     <div>
       <p>Contact:<br>
-      <a href = "https://www.linkedin.com/in/jakobus-hettinga/" target = "_blank">LinkedIn</a> | <a href = "https://github.com/jchettinga" target = "_blank">GitHub</a> | <a href = "./contact.html">Email</a></p>
+      <a href = "https://www.linkedin.com/in/jakobus-hettinga/" target = "_blank" id = "plainLink">LinkedIn</a> | <a href = "https://github.com/jchettinga" target = "_blank" id = "plainLink">GitHub</a> | <a href = "./contact.html" id = "plainLink">Email</a></p>
     </div>`;
 
 document.getElementById("header").innerHTML = headerContent;
