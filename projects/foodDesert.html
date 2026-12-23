@@ -1,0 +1,270 @@
+<!-- @format -->
+
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Jakobus Hettinga - about</title>
+    <meta
+      name="description"
+      content="Jakobus Hettinga's portfolio and website - Food Desert Project"
+    />
+    <meta name="author" content="Jakobus Hettinga" />
+    <meta name="viewport" content="width=device-width, initial-scale = 1" />
+    <link rel="stylesheet" href="./../styles.css" />
+    <link rel="icon" type="image/x-icon" href="./../favicon.ico" />
+  </head>
+  <body>
+    <div id="header"></div>
+    <div class="mainCont">
+      <div class="full">
+        <h2>Food Deserts on the Northern Avalon, Newfoundland and Labrador</h2>
+        <h4>
+          Ever wondered how the distribution of major grocery chains affects
+          food distributions in your community?
+        </h4>
+        <p>
+          This was a question that I have pondered following the closure of a
+          major grocery retailer in my neighbourhood earlier in 2026. As I found
+          myself traveling further to purchase my regular groceries, I wondered,
+          how does the distribution of grocery stores in my region affect the
+          average person's access to affordable food. The concept of Food
+          Deserts frequently came up in conversations with my neighbours, and I
+          felt encouraged with my background in Geographic Information Systems
+          to map the distribution of major food access points across the
+          Northern part of the Avalon Peninsula of Newfoundland and Labrador.
+        </p>
+        <h4>What is a food desert?</h4>
+        <p>
+          As described in a technical report from
+          <i>Government and Municipalities of Québec, </i>“The food desert is a
+          region offering poor access to food shops (grocery stores,
+          supermarkets, and public markets) [...] in which residences are
+          located on average more than 1 kilometre from a food shops in urban
+          locations” (2026). Other indices often include additional parameters
+          which may impact a resident's access to affordable food such as income
+          levels (Slater et al., 2017).
+        </p>
+        <p>
+          I present the Greater St. John's Metro Area region, including
+          municipalities St. John's, Mount Pearl, Paradise, Portugal Cove-St.
+          Philips, Conception Bay South, and Torbay with euclidean distances to
+          the nearest major grocery store. This was created using data provided
+          by Open Street Maps (OSM), which returned major grocery stores in the
+          region, including national brands such as Dominion (Loblaws), Sobey's,
+          and Walmart, as well as locally owned grocers such as Colemans,
+          Belbin's Grocery, and Bidgoods Supermarket, and specialized
+          supermarkets such as Desi Mart and Wandebo African Store. These stores
+          were selected using a query selecting only shops tagged with
+          “supermarket”.
+        </p>
+        <div class="media">
+          <a href="./../img/foodDesertLayout.png" target="_blank">
+            <img
+              src="./../img/foodDesertLayout.png"
+              alt="Map showing Euclidean Distance to Supermarkets on the Northern Avalon, Newfoundland"
+          /></a>
+          <caption>
+            Euclidean Distance to Supermarkets on the Northern Avalon,
+            Newfoundland. Click to see full image.
+          </caption>
+        </div>
+        <p>
+          The results showcase the regional distribution of supermarkets in the
+          region, and exemplify how certain areas lack diverse and affordable
+          food access. Notable areas include regions within
+        </p>
+        <ul>
+          <li>St. John's East-end</li>
+          <li>Quidi Vidi village</li>
+          <li>Mount Pearl</li>
+          <li>Paradise</li>
+          <li>Portugal Cove-St. Phillips</li>
+          <li>Petty Harbour-Maddox Cove.</li>
+        </ul>
+        <p>
+          These locations sit well outside of the 1 kilometre cut-off used to
+          define a Food Desert above. Despite this, almost the whole of the
+          northern Avalon Peninsula is within 5 kilometres of a major
+          supermarket.
+        </p>
+        <p>
+          This map shows how urban distribution of affordable food access is not
+          uniform, and that different neighbourhoods can be significantly
+          affected by a lack of variability and availability of food access
+          points across a metropolitan area.
+        </p>
+        <p>
+          More information can be found here including methodologies, data
+          sources, and references.
+        </p>
+        <h3>Methodology</h3>
+        <h4>Food Access Locations</h4>
+        <p>
+          I began by exploring the region using Open Street Maps data including
+          the different food access point types. I queried the OSM data
+          repository using the <i>shop</i> field, gathering the locations of
+          each business with a value of “supermarket”, “grocery”, “convenience”,
+          and “health_food”.
+        </p>
+        <p>
+          My objective was to explore which parts of the St. John's Metro Area
+          and surrounding areas had greater access to <i>affordable</i> and
+          <i>diverse</i>
+          foods. With my preexisting knowledge of the region, I determined that
+          the shops that had values “convenience” and “health_food” did not
+          accurately represent this category as these typically returned one of
+          three businesses:
+        </p>
+        <ul>
+          <li>
+            <p>
+              <b>gas stations</b>, which primarily sell snacks and do not
+              typically have grocery staples such as milk, eggs, flour, and/or
+              canned goods and are typically significantly more expensive than
+              other food access locations.
+            </p>
+          </li>
+          <li>
+            <p>
+              <b>health shops</b>, which primarily sell health foods and
+              supplements which are significantly more expensive than
+              traditional supermarkets and do not sell typical staple foods.
+            </p>
+          </li>
+          <li>
+            <p>
+              <b>specialty grocers</b>, which do not typically sell grocery
+              staples such as milk, eggs, or flour.
+            </p>
+          </li>
+        </ul>
+        <p>
+          Therefore, the query was refined to return shops tagged with
+          “supermarket” as these encompassed shops large and small and represent
+          the typical grocery locations with large varieties of products and
+          with reasonable prices.
+        </p>
+        <h4>Study area</h4>
+        <p>
+          The Canadian province of Newfoundland and Labrador (N.L.) generally
+          has a very sparse population, with the majority of the province's
+          population living on the northern part of the Avalon Peninsula on the
+          eastern most part of the province, which includes the province's
+          capital city St. John's. The area I chose for this study explores the
+          area around St. John's, N.L., which is often referred to as the Metro
+          Area, and includes 6 of the province's most populous municipalities;
+          St. John's, Conception Bay South, Paradise, Mount Pearl, Portugal
+          Cove-St. Philip's, and Torbay. The entire area in this study has a
+          population of roughly 230,000 residents according toe World Population
+          Review's 2026 estimates [<a href="#ref">1</a>]. With a total
+          provincial population of 553,156 (Oct. 1, 2026 estimate)[<a
+            href="#ref"
+            >2</a
+          >], this study area, therefore, represents a large proportion of the
+          province's residents.
+        </p>
+        <p>
+          The output from the QuickOSM query was two layers: a point layer and
+          polygon layer of supermarkets in the region. The following steps were
+          conducted using standard QGIS processing tools.
+        </p>
+        <ol>
+          <li>
+            The polygon layer represented the footprint of large grocers.
+            Therefore, the centroids of each polygon were created.
+          </li>
+          <li>
+            The supermarket points and centroids were merged into one vector
+            layer.
+          </li>
+          <li>
+            The point data was re-projected into NAD 83 UTM 22N (EPSG 26922)
+            since the QuickOSM outputs default to QGS84 (EPSG 4326). This is
+            done to better facilitate the creation of a euclidean distance
+            raster.
+          </li>
+          <li>
+            The points were rasterized into 1 metre by 1 metre raster pixels.
+          </li>
+          <li>
+            Euclidean distance to each raster was calculated, with a maximum
+            distance set to 10 kilometres using 1 metre by 1 metre raster
+            pixels.
+          </li>
+          <li>
+            Using QuickOSM, the shoreline for the region was generated, and
+            polygonized to create a mask layer for the euclidean raster layer.
+          </li>
+          <li>
+            The resulting raster layer was stylized to better display the
+            distances from each supermarket location.
+          </li>
+        </ol>
+        <p>
+          The result showcases the areas within the region which have greater
+          access to food, and those areas that are further removed from
+          accessible and diverse sources of groceries. This also showcases how
+          the distribution of food access is variable and additional conditions
+          such as lower income levels or reduced mobility may result in certain
+          regions having very poor access to food access.
+        </p>
+        <p>Tools used:</p>
+        <ul>
+          <li>Open Street Maps</li>
+          <li>QGIS version 4.2.2</li>
+          <li>QuickOSM plugin for QGIS version 2.6.1</li>
+        </ul>
+        <p>
+          [AI disclosure: No AI was use in the creation or presentation of this
+          project]
+        </p>
+
+        <h4 id="ref">References:</h4>
+        <p>
+          Government and Municipalities of Quebec (2026). Indices of food desert
+          and accessibility to food shops – Summary Sheet – Food desert index
+          (Translated by Jakobus Hettinga).
+          <i
+            >Institut national de santé publique du Québec.
+            <a
+              href="https://cartes.inspq.qc.ca/fiches/Geoportail_FS_MAPAQ_aliment_deserts.pdf"
+              >https://cartes.inspq.qc.ca/fiches/Geoportail_FS_MAPAQ_aliment_deserts.pdf</a
+            ></i
+          >
+        </p>
+        <p>
+          <span style="font-style: normal"
+            ><span style="font-weight: normal"
+              >Slater, J., Epp-Koop, S., Jakilazek, M., &amp; Green, C. (2017).
+            </span></span
+          >Food deserts in Winnipeg, Canada: a novel method for measuring a
+          complex and contested construct.
+          <i>Health Promotion and Chronic Disease Prevention in Canada </i
+          ><i>Vol 31</i>(10).
+          <a href="https://doi.org/10.24095/hpcdp.37.10.05"
+            >https://doi.org/10.24095/hpcdp.37.10.05</a
+          >
+        </p>
+        <p>
+          [1] Newfoundland Cities by Population 2026. (n.d.).
+          <i>World Population Review. </i>Accessed on Dec. 23, 2026.
+          <a
+            href="https://worldpopulationreview.com/cities/province/newfoundland"
+            >https://worldpopulationreview.com/cities/province/newfoundland</a
+          >
+        </p>
+        <p>
+          [2] Population estimates, quarterly. (Dec. 16, 2026). StatCan.
+          Accessed on Dec. 23, 2026.
+          <a
+            href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901"
+            >https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901</a
+          >
+        </p>
+      </div>
+    </div>
+    <div id="footer"></div>
+    <script src="./../layout.js"></script>
+  </body>
+</html>
