@@ -27,7 +27,7 @@ a {
 }
 
 #plainLink {
-  text-decoration: underline;
+  text-decoration: none;
   color: inherit;
 }
 /*this is for formatting the header nav bar*/
@@ -45,10 +45,6 @@ a {
   border-style: solid;
   border-width: 3.5px;
   z-index: 1; /*make sure all relative content displays behind the nav bar*/
-}
-
-#header a {
-  text-decoration: none;
 }
 
 #header .title {
@@ -104,6 +100,25 @@ a {
   border-style: outset;
 }
 
+.projectFrame {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  border-style: solid;
+  border-color: var(--colourdark);
+  border-width: 5px;
+  padding: 10px;
+  text-decoration: none;
+}
+
+.projectPrev {
+  height: 20vh;
+}
+
+.projectPrev img {
+  height: 100%;
+  float: right;
+  border-width: 1px;
+}
 @media screen and (max-width: 1200px) {
   div.mainCont {
     flex-direction: column;
