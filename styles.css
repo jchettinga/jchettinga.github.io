@@ -23,9 +23,13 @@ div {
 
 a {
   text-decoration: underline;
-  color: inherit;
+  color: var(--colourdark);
 }
 
+#plainLink {
+  text-decoration: underline;
+  color: inherit;
+}
 /*this is for formatting the header nav bar*/
 #header {
   position: sticky;
